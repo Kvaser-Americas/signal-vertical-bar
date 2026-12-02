@@ -52,46 +52,11 @@ Keep the downloaded file in its original `.tgz` format. If the download button i
 - **Persistent settings:** Retain signal, range, gradient, alarm, font size, and settings-panel configuration.
 - **Workspace handling:** Retain the selected channel across workspace switches and repaint when the view is restored or resized.
 
-## Quick start
-
-1. Choose a decoded channel under **Signal**.
-2. Choose a **Range** mode:
-   - **DBC range:** Use the declared signal limits. If the DBC limits are unusable, such as `[0|0]`, the extension falls back to the physical raw range.
-   - **Automatic range:** Scale using the newest 500 values. Use **Reset auto scale** to clear that history.
-   - **Manual range:** Enter **Minimum** and **Maximum** values. The maximum must be greater than the minimum.
-3. Toggle **Blue-to-red gradient** to change the coloring.
-4. Select a **Font size** that fits your workspace.
-5. Leave **Alarm** off or configure an above/below threshold.
-6. Start the measurement and watch the slider follow the signal.
-7. Hide the settings panel when you want more display space.
-
-## Troubleshooting and limitations
-
-**No signals available:** Confirm a DBC is loaded and its database node is connected to the correct CAN source.
-
-**Value or slider is not changing:** Confirm the measurement is running and the selected signal matches incoming traffic. A displayed value alone does not confirm that the measurement is live.
-
-**Scale is unexpected:** Check the DBC’s limits, try manual mode, or reset the automatic-range history. Manual mode requires the maximum to exceed the minimum.
-
-**A red indicator appears:** Check the configured alarm threshold. With the alarm off, the optional color gradient simply represents position within the selected range; it does not indicate an alarm.
-
-This is example software for self-service use. Values and units depend on your DBC and source configuration. Validate your setup and results for your application. The on-screen alarm is a display feature, not a safety interlock.
-
 ## Version 1.0.1
 
 Adds a persistent 10–24-pixel font-size selector for the value, unit, signal name, scale labels, and alarm text.
 
 Version 1.0.0 introduced the moving slider, optional gradient, DBC/automatic/manual ranges, threshold alarms, and persistent settings.
-
-## Feedback and product support
-
-Where enabled, use this repository’s **Issues** tab to report problems or suggest improvements. Include your CanKing version, extension version, range/alarm settings, and steps to reproduce the problem. A response or fix is not guaranteed. Do not include confidential databases, traffic, or customer data in public reports.
-
-For general Kvaser product information, downloads, and support resources, visit [kvaser.com](https://kvaser.com). This does not imply support for this example extension.
-
-## Distribution and licensing
-
-This repository distributes a built CanKing extension package. The supplied package is marked `UNLICENSED` and does not include an open-source license or the original development source project. Public download availability does not itself grant an open-source license. No additional license permissions are granted by this README.
 
 ---
 
